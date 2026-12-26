@@ -1,0 +1,39 @@
+
+--- Hospital Check-Up Report ---
+Date: 06-10-2026 02:28 PM
+
+Name: Sakshi Ostwal
+Age: 23
+Adult: True
+BMI: 15.43 - Underweight
+Temperature Status: Low Temperature
+Emergency Level: Normal
+Needs Attention: False
+Discount Applied: True
+Final Fee: Rs. 450.00
+
+--- Hospital Check-Up Report ---
+Date: 07-10-2026 10:18 PM
+
+Name: Ajinkya Dhumne
+Age: 24
+Adult: True
+BMI: 25.62 - Overweight
+Temperature Status: Fever
+Emergency Level: Normal
+Needs Attention: False
+Discount Applied: True
+Final Fee: Rs. 450.00
+
+--- Hospital Check-Up Report ---
+Date: 29-10-2026 03:28 PM
+
+Name: Divya Ahire
+Age: 24
+Adult: True
+BMI: 15.94 - Underweight
+Temperature Status: Normal Temperature
+Emergency Level: Medium Emergency
+Needs Attention: True
+Discount Applied: True
+Final Fee: Rs. 450.00
