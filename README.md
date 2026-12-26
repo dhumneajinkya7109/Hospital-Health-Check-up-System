@@ -87,6 +87,8 @@ These are simplified rules for learning, not medical guidance.
 - Validate inputs such as height, weight and patient number
 - Store patient records in a database
 - Add a graphical or web interface
+- <img width="320" height="435" alt="image" src="https://github.com/user-attachments/assets/96deb72a-9a72-40cc-a5e5-ecadab8f3762" />
+
 
 ## 👤 Author
 
